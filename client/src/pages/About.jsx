@@ -6,14 +6,14 @@ export default function About() {
       <h1 className="text-3xl font-bold mb-4 text-slate-800">About </h1>
       <div className="flex items-center justify-center space-x-16">
         <img
-          src="https://harsh-portfolio-three.vercel.app/static/media/harsh_photo.b360ad61a5d174f6226a.png"
-          alt="img"
-          className="h-72 w-72 rounded-full"
+          // src="https://harsh-portfolio-three.vercel.app/static/media/harsh_photo.b360ad61a5d174f6226a.png"
+          // alt="img"
+          // className="h-72 w-72 rounded-full"
         />
         <div className="text-base font-serif font-semibold">
           <p className="mb-4 text-slate-700">
-            HarshEstate is a leading real estate agency that specializes in
-            helping clients buy, sell, and rent properties in the most desirable
+            Ambienco.com is a leading real estate agency that specializes in
+            helping clients buy, sell, and rent properties and co-working spaces in the most desirable
             neighborhoods. Our team of experienced agents is dedicated to
             providing exceptional service and making the buying and selling
             process as smooth as possible.
